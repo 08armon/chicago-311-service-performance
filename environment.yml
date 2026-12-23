@@ -1,0 +1,16 @@
+name: chicago311
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas
+  - pyarrow
+  - requests
+  - statsmodels
+  - matplotlib
+  - jupyterlab
+  - ipykernel
+  - openpyxl
+  - pip
+  - pip:
+      - duckdb
