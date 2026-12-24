@@ -1,7 +1,6 @@
 """Download Chicago 311 service requests from the city's open data API, one CSV per month.
 
-Run from the repository folder:  python scripts/download_311.py
-Safe to stop and restart: months already saved are skipped.
+Months already in data/raw are skipped, so an interrupted run can be restarted.
 """
 import io
 import os
@@ -47,7 +46,7 @@ def get_page(where, offset):
         except requests.RequestException as e:
             print(f"  {type(e).__name__}, retrying in {15 * (attempt + 1)} s")
         time.sleep(15 * (attempt + 1))
-    raise RuntimeError("The API kept failing. Wait a few minutes and run the script again.")
+    raise RuntimeError("API request failed after 5 attempts")
 
 
 def download_month(start):
@@ -80,7 +79,7 @@ def main():
         download_month(month)
         month = next_month(month)
     (OUT / "_pulled_on.txt").write_text(f"{date.today()}\n")
-    print("Done. Pull date saved to data/raw/_pulled_on.txt")
+    print("Done. Pull date written to data/raw/_pulled_on.txt")
 
 
 if __name__ == "__main__":

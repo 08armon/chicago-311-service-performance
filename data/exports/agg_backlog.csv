@@ -1,0 +1,931 @@
+month_end,sr_type,short_label,open_requests
+2019-04-01,Abandoned Vehicle Complaint,Abandoned vehicle,926
+2019-04-01,Dead Animal Pick-Up Request,Dead animal,35
+2019-04-01,Fly Dumping Complaint,Fly dumping,243
+2019-04-01,Garbage Cart Maintenance,Garbage cart,653
+2019-04-01,Graffiti Removal Request,Graffiti,271
+2019-04-01,Pothole in Street Complaint,Pothole,4198
+2019-04-01,Rodent Baiting/Rat Complaint,Rodents,283
+2019-04-01,Street Light Out Complaint,Street light,3920
+2019-04-01,Traffic Signal Out Complaint,Traffic signal,238
+2019-04-01,Tree Debris Clean-Up Request,Tree debris,132
+2019-05-01,Abandoned Vehicle Complaint,Abandoned vehicle,1353
+2019-05-01,Dead Animal Pick-Up Request,Dead animal,13
+2019-05-01,Fly Dumping Complaint,Fly dumping,252
+2019-05-01,Garbage Cart Maintenance,Garbage cart,959
+2019-05-01,Graffiti Removal Request,Graffiti,158
+2019-05-01,Pothole in Street Complaint,Pothole,2405
+2019-05-01,Rodent Baiting/Rat Complaint,Rodents,163
+2019-05-01,Street Light Out Complaint,Street light,3384
+2019-05-01,Traffic Signal Out Complaint,Traffic signal,476
+2019-05-01,Tree Debris Clean-Up Request,Tree debris,223
+2019-06-01,Abandoned Vehicle Complaint,Abandoned vehicle,874
+2019-06-01,Dead Animal Pick-Up Request,Dead animal,41
+2019-06-01,Fly Dumping Complaint,Fly dumping,394
+2019-06-01,Garbage Cart Maintenance,Garbage cart,1445
+2019-06-01,Graffiti Removal Request,Graffiti,190
+2019-06-01,Pothole in Street Complaint,Pothole,3708
+2019-06-01,Rodent Baiting/Rat Complaint,Rodents,277
+2019-06-01,Street Light Out Complaint,Street light,2465
+2019-06-01,Traffic Signal Out Complaint,Traffic signal,602
+2019-06-01,Tree Debris Clean-Up Request,Tree debris,560
+2019-07-01,Abandoned Vehicle Complaint,Abandoned vehicle,886
+2019-07-01,Dead Animal Pick-Up Request,Dead animal,99
+2019-07-01,Fly Dumping Complaint,Fly dumping,502
+2019-07-01,Garbage Cart Maintenance,Garbage cart,1335
+2019-07-01,Graffiti Removal Request,Graffiti,276
+2019-07-01,Pothole in Street Complaint,Pothole,5354
+2019-07-01,Rodent Baiting/Rat Complaint,Rodents,817
+2019-07-01,Street Light Out Complaint,Street light,1735
+2019-07-01,Traffic Signal Out Complaint,Traffic signal,838
+2019-07-01,Tree Debris Clean-Up Request,Tree debris,397
+2019-08-01,Abandoned Vehicle Complaint,Abandoned vehicle,1325
+2019-08-01,Dead Animal Pick-Up Request,Dead animal,73
+2019-08-01,Fly Dumping Complaint,Fly dumping,431
+2019-08-01,Garbage Cart Maintenance,Garbage cart,1607
+2019-08-01,Graffiti Removal Request,Graffiti,196
+2019-08-01,Pothole in Street Complaint,Pothole,6697
+2019-08-01,Rodent Baiting/Rat Complaint,Rodents,729
+2019-08-01,Street Light Out Complaint,Street light,1990
+2019-08-01,Traffic Signal Out Complaint,Traffic signal,941
+2019-08-01,Tree Debris Clean-Up Request,Tree debris,490
+2019-09-01,Abandoned Vehicle Complaint,Abandoned vehicle,1719
+2019-09-01,Dead Animal Pick-Up Request,Dead animal,57
+2019-09-01,Fly Dumping Complaint,Fly dumping,494
+2019-09-01,Garbage Cart Maintenance,Garbage cart,1441
+2019-09-01,Graffiti Removal Request,Graffiti,187
+2019-09-01,Pothole in Street Complaint,Pothole,7485
+2019-09-01,Rodent Baiting/Rat Complaint,Rodents,1065
+2019-09-01,Street Light Out Complaint,Street light,2515
+2019-09-01,Traffic Signal Out Complaint,Traffic signal,1101
+2019-09-01,Tree Debris Clean-Up Request,Tree debris,340
+2019-10-01,Abandoned Vehicle Complaint,Abandoned vehicle,1627
+2019-10-01,Dead Animal Pick-Up Request,Dead animal,67
+2019-10-01,Fly Dumping Complaint,Fly dumping,355
+2019-10-01,Garbage Cart Maintenance,Garbage cart,1734
+2019-10-01,Graffiti Removal Request,Graffiti,178
+2019-10-01,Pothole in Street Complaint,Pothole,7797
+2019-10-01,Rodent Baiting/Rat Complaint,Rodents,736
+2019-10-01,Street Light Out Complaint,Street light,3456
+2019-10-01,Traffic Signal Out Complaint,Traffic signal,1278
+2019-10-01,Tree Debris Clean-Up Request,Tree debris,149
+2019-11-01,Abandoned Vehicle Complaint,Abandoned vehicle,707
+2019-11-01,Dead Animal Pick-Up Request,Dead animal,14
+2019-11-01,Fly Dumping Complaint,Fly dumping,166
+2019-11-01,Garbage Cart Maintenance,Garbage cart,1361
+2019-11-01,Graffiti Removal Request,Graffiti,104
+2019-11-01,Pothole in Street Complaint,Pothole,7451
+2019-11-01,Rodent Baiting/Rat Complaint,Rodents,250
+2019-11-01,Street Light Out Complaint,Street light,5335
+2019-11-01,Traffic Signal Out Complaint,Traffic signal,1509
+2019-11-01,Tree Debris Clean-Up Request,Tree debris,171
+2019-12-01,Abandoned Vehicle Complaint,Abandoned vehicle,961
+2019-12-01,Dead Animal Pick-Up Request,Dead animal,24
+2019-12-01,Fly Dumping Complaint,Fly dumping,210
+2019-12-01,Garbage Cart Maintenance,Garbage cart,2226
+2019-12-01,Graffiti Removal Request,Graffiti,121
+2019-12-01,Pothole in Street Complaint,Pothole,6423
+2019-12-01,Rodent Baiting/Rat Complaint,Rodents,127
+2019-12-01,Street Light Out Complaint,Street light,5296
+2019-12-01,Traffic Signal Out Complaint,Traffic signal,1689
+2019-12-01,Tree Debris Clean-Up Request,Tree debris,129
+2020-01-01,Abandoned Vehicle Complaint,Abandoned vehicle,1117
+2020-01-01,Dead Animal Pick-Up Request,Dead animal,9
+2020-01-01,Fly Dumping Complaint,Fly dumping,138
+2020-01-01,Garbage Cart Maintenance,Garbage cart,5043
+2020-01-01,Graffiti Removal Request,Graffiti,80
+2020-01-01,Pothole in Street Complaint,Pothole,5523
+2020-01-01,Rodent Baiting/Rat Complaint,Rodents,119
+2020-01-01,Street Light Out Complaint,Street light,5122
+2020-01-01,Traffic Signal Out Complaint,Traffic signal,1555
+2020-01-01,Tree Debris Clean-Up Request,Tree debris,35
+2020-02-01,Abandoned Vehicle Complaint,Abandoned vehicle,1619
+2020-02-01,Dead Animal Pick-Up Request,Dead animal,24
+2020-02-01,Fly Dumping Complaint,Fly dumping,89
+2020-02-01,Garbage Cart Maintenance,Garbage cart,4217
+2020-02-01,Graffiti Removal Request,Graffiti,117
+2020-02-01,Pothole in Street Complaint,Pothole,2438
+2020-02-01,Rodent Baiting/Rat Complaint,Rodents,113
+2020-02-01,Street Light Out Complaint,Street light,4713
+2020-02-01,Traffic Signal Out Complaint,Traffic signal,1701
+2020-02-01,Tree Debris Clean-Up Request,Tree debris,81
+2020-03-01,Abandoned Vehicle Complaint,Abandoned vehicle,1522
+2020-03-01,Dead Animal Pick-Up Request,Dead animal,22
+2020-03-01,Fly Dumping Complaint,Fly dumping,89
+2020-03-01,Garbage Cart Maintenance,Garbage cart,1863
+2020-03-01,Graffiti Removal Request,Graffiti,167
+2020-03-01,Pothole in Street Complaint,Pothole,1068
+2020-03-01,Rodent Baiting/Rat Complaint,Rodents,157
+2020-03-01,Street Light Out Complaint,Street light,3265
+2020-03-01,Traffic Signal Out Complaint,Traffic signal,1719
+2020-03-01,Tree Debris Clean-Up Request,Tree debris,106
+2020-04-01,Abandoned Vehicle Complaint,Abandoned vehicle,1012
+2020-04-01,Dead Animal Pick-Up Request,Dead animal,26
+2020-04-01,Fly Dumping Complaint,Fly dumping,107
+2020-04-01,Garbage Cart Maintenance,Garbage cart,1185
+2020-04-01,Graffiti Removal Request,Graffiti,127
+2020-04-01,Pothole in Street Complaint,Pothole,766
+2020-04-01,Rodent Baiting/Rat Complaint,Rodents,153
+2020-04-01,Street Light Out Complaint,Street light,3021
+2020-04-01,Traffic Signal Out Complaint,Traffic signal,1776
+2020-04-01,Tree Debris Clean-Up Request,Tree debris,44
+2020-05-01,Abandoned Vehicle Complaint,Abandoned vehicle,1520
+2020-05-01,Dead Animal Pick-Up Request,Dead animal,19
+2020-05-01,Fly Dumping Complaint,Fly dumping,110
+2020-05-01,Garbage Cart Maintenance,Garbage cart,1063
+2020-05-01,Graffiti Removal Request,Graffiti,129
+2020-05-01,Pothole in Street Complaint,Pothole,705
+2020-05-01,Rodent Baiting/Rat Complaint,Rodents,214
+2020-05-01,Street Light Out Complaint,Street light,1346
+2020-05-01,Traffic Signal Out Complaint,Traffic signal,1762
+2020-05-01,Tree Debris Clean-Up Request,Tree debris,222
+2020-06-01,Abandoned Vehicle Complaint,Abandoned vehicle,2800
+2020-06-01,Dead Animal Pick-Up Request,Dead animal,162
+2020-06-01,Fly Dumping Complaint,Fly dumping,336
+2020-06-01,Garbage Cart Maintenance,Garbage cart,3422
+2020-06-01,Graffiti Removal Request,Graffiti,315
+2020-06-01,Pothole in Street Complaint,Pothole,1752
+2020-06-01,Rodent Baiting/Rat Complaint,Rodents,1871
+2020-06-01,Street Light Out Complaint,Street light,1163
+2020-06-01,Traffic Signal Out Complaint,Traffic signal,1756
+2020-06-01,Tree Debris Clean-Up Request,Tree debris,265
+2020-07-01,Abandoned Vehicle Complaint,Abandoned vehicle,4354
+2020-07-01,Dead Animal Pick-Up Request,Dead animal,34
+2020-07-01,Fly Dumping Complaint,Fly dumping,520
+2020-07-01,Garbage Cart Maintenance,Garbage cart,5893
+2020-07-01,Graffiti Removal Request,Graffiti,150
+2020-07-01,Pothole in Street Complaint,Pothole,2139
+2020-07-01,Rodent Baiting/Rat Complaint,Rodents,1195
+2020-07-01,Street Light Out Complaint,Street light,2106
+2020-07-01,Traffic Signal Out Complaint,Traffic signal,1868
+2020-07-01,Tree Debris Clean-Up Request,Tree debris,972
+2020-08-01,Abandoned Vehicle Complaint,Abandoned vehicle,6556
+2020-08-01,Dead Animal Pick-Up Request,Dead animal,38
+2020-08-01,Fly Dumping Complaint,Fly dumping,607
+2020-08-01,Garbage Cart Maintenance,Garbage cart,6673
+2020-08-01,Graffiti Removal Request,Graffiti,164
+2020-08-01,Pothole in Street Complaint,Pothole,2438
+2020-08-01,Rodent Baiting/Rat Complaint,Rodents,1926
+2020-08-01,Street Light Out Complaint,Street light,1874
+2020-08-01,Traffic Signal Out Complaint,Traffic signal,1832
+2020-08-01,Tree Debris Clean-Up Request,Tree debris,502
+2020-09-01,Abandoned Vehicle Complaint,Abandoned vehicle,8665
+2020-09-01,Dead Animal Pick-Up Request,Dead animal,75
+2020-09-01,Fly Dumping Complaint,Fly dumping,459
+2020-09-01,Garbage Cart Maintenance,Garbage cart,8968
+2020-09-01,Graffiti Removal Request,Graffiti,262
+2020-09-01,Pothole in Street Complaint,Pothole,2509
+2020-09-01,Rodent Baiting/Rat Complaint,Rodents,1775
+2020-09-01,Street Light Out Complaint,Street light,3639
+2020-09-01,Traffic Signal Out Complaint,Traffic signal,1773
+2020-09-01,Tree Debris Clean-Up Request,Tree debris,1926
+2020-10-01,Abandoned Vehicle Complaint,Abandoned vehicle,8882
+2020-10-01,Dead Animal Pick-Up Request,Dead animal,57
+2020-10-01,Fly Dumping Complaint,Fly dumping,359
+2020-10-01,Garbage Cart Maintenance,Garbage cart,8562
+2020-10-01,Graffiti Removal Request,Graffiti,116
+2020-10-01,Pothole in Street Complaint,Pothole,2243
+2020-10-01,Rodent Baiting/Rat Complaint,Rodents,2531
+2020-10-01,Street Light Out Complaint,Street light,2540
+2020-10-01,Traffic Signal Out Complaint,Traffic signal,1825
+2020-10-01,Tree Debris Clean-Up Request,Tree debris,533
+2020-11-01,Abandoned Vehicle Complaint,Abandoned vehicle,8224
+2020-11-01,Dead Animal Pick-Up Request,Dead animal,30
+2020-11-01,Fly Dumping Complaint,Fly dumping,155
+2020-11-01,Garbage Cart Maintenance,Garbage cart,6835
+2020-11-01,Graffiti Removal Request,Graffiti,152
+2020-11-01,Pothole in Street Complaint,Pothole,2118
+2020-11-01,Rodent Baiting/Rat Complaint,Rodents,864
+2020-11-01,Street Light Out Complaint,Street light,1959
+2020-11-01,Traffic Signal Out Complaint,Traffic signal,1841
+2020-11-01,Tree Debris Clean-Up Request,Tree debris,161
+2020-12-01,Abandoned Vehicle Complaint,Abandoned vehicle,7772
+2020-12-01,Dead Animal Pick-Up Request,Dead animal,56
+2020-12-01,Fly Dumping Complaint,Fly dumping,125
+2020-12-01,Garbage Cart Maintenance,Garbage cart,6461
+2020-12-01,Graffiti Removal Request,Graffiti,213
+2020-12-01,Pothole in Street Complaint,Pothole,1785
+2020-12-01,Rodent Baiting/Rat Complaint,Rodents,202
+2020-12-01,Street Light Out Complaint,Street light,1668
+2020-12-01,Traffic Signal Out Complaint,Traffic signal,1871
+2020-12-01,Tree Debris Clean-Up Request,Tree debris,89
+2021-01-01,Abandoned Vehicle Complaint,Abandoned vehicle,8565
+2021-01-01,Dead Animal Pick-Up Request,Dead animal,5
+2021-01-01,Fly Dumping Complaint,Fly dumping,191
+2021-01-01,Garbage Cart Maintenance,Garbage cart,7559
+2021-01-01,Graffiti Removal Request,Graffiti,111
+2021-01-01,Pothole in Street Complaint,Pothole,499
+2021-01-01,Rodent Baiting/Rat Complaint,Rodents,98
+2021-01-01,Street Light Out Complaint,Street light,1014
+2021-01-01,Traffic Signal Out Complaint,Traffic signal,1806
+2021-01-01,Tree Debris Clean-Up Request,Tree debris,61
+2021-02-01,Abandoned Vehicle Complaint,Abandoned vehicle,9587
+2021-02-01,Dead Animal Pick-Up Request,Dead animal,26
+2021-02-01,Fly Dumping Complaint,Fly dumping,91
+2021-02-01,Garbage Cart Maintenance,Garbage cart,8718
+2021-02-01,Graffiti Removal Request,Graffiti,238
+2021-02-01,Pothole in Street Complaint,Pothole,497
+2021-02-01,Rodent Baiting/Rat Complaint,Rodents,234
+2021-02-01,Street Light Out Complaint,Street light,567
+2021-02-01,Traffic Signal Out Complaint,Traffic signal,1612
+2021-02-01,Tree Debris Clean-Up Request,Tree debris,19
+2021-03-01,Abandoned Vehicle Complaint,Abandoned vehicle,10517
+2021-03-01,Dead Animal Pick-Up Request,Dead animal,96
+2021-03-01,Fly Dumping Complaint,Fly dumping,192
+2021-03-01,Garbage Cart Maintenance,Garbage cart,10552
+2021-03-01,Graffiti Removal Request,Graffiti,192
+2021-03-01,Pothole in Street Complaint,Pothole,790
+2021-03-01,Rodent Baiting/Rat Complaint,Rodents,403
+2021-03-01,Street Light Out Complaint,Street light,1102
+2021-03-01,Traffic Signal Out Complaint,Traffic signal,1361
+2021-03-01,Tree Debris Clean-Up Request,Tree debris,24
+2021-04-01,Abandoned Vehicle Complaint,Abandoned vehicle,9459
+2021-04-01,Dead Animal Pick-Up Request,Dead animal,15
+2021-04-01,Fly Dumping Complaint,Fly dumping,365
+2021-04-01,Garbage Cart Maintenance,Garbage cart,9108
+2021-04-01,Graffiti Removal Request,Graffiti,194
+2021-04-01,Pothole in Street Complaint,Pothole,838
+2021-04-01,Rodent Baiting/Rat Complaint,Rodents,476
+2021-04-01,Street Light Out Complaint,Street light,1124
+2021-04-01,Traffic Signal Out Complaint,Traffic signal,1387
+2021-04-01,Tree Debris Clean-Up Request,Tree debris,99
+2021-05-01,Abandoned Vehicle Complaint,Abandoned vehicle,8280
+2021-05-01,Dead Animal Pick-Up Request,Dead animal,18
+2021-05-01,Fly Dumping Complaint,Fly dumping,323
+2021-05-01,Garbage Cart Maintenance,Garbage cart,9127
+2021-05-01,Graffiti Removal Request,Graffiti,185
+2021-05-01,Pothole in Street Complaint,Pothole,915
+2021-05-01,Rodent Baiting/Rat Complaint,Rodents,358
+2021-05-01,Street Light Out Complaint,Street light,775
+2021-05-01,Traffic Signal Out Complaint,Traffic signal,1389
+2021-05-01,Tree Debris Clean-Up Request,Tree debris,170
+2021-06-01,Abandoned Vehicle Complaint,Abandoned vehicle,7639
+2021-06-01,Dead Animal Pick-Up Request,Dead animal,82
+2021-06-01,Fly Dumping Complaint,Fly dumping,468
+2021-06-01,Garbage Cart Maintenance,Garbage cart,10784
+2021-06-01,Graffiti Removal Request,Graffiti,494
+2021-06-01,Pothole in Street Complaint,Pothole,1546
+2021-06-01,Rodent Baiting/Rat Complaint,Rodents,1246
+2021-06-01,Street Light Out Complaint,Street light,1003
+2021-06-01,Traffic Signal Out Complaint,Traffic signal,1419
+2021-06-01,Tree Debris Clean-Up Request,Tree debris,461
+2021-07-01,Abandoned Vehicle Complaint,Abandoned vehicle,7835
+2021-07-01,Dead Animal Pick-Up Request,Dead animal,34
+2021-07-01,Fly Dumping Complaint,Fly dumping,598
+2021-07-01,Garbage Cart Maintenance,Garbage cart,12335
+2021-07-01,Graffiti Removal Request,Graffiti,258
+2021-07-01,Pothole in Street Complaint,Pothole,2367
+2021-07-01,Rodent Baiting/Rat Complaint,Rodents,2577
+2021-07-01,Street Light Out Complaint,Street light,1090
+2021-07-01,Traffic Signal Out Complaint,Traffic signal,1444
+2021-07-01,Tree Debris Clean-Up Request,Tree debris,1034
+2021-08-01,Abandoned Vehicle Complaint,Abandoned vehicle,7539
+2021-08-01,Dead Animal Pick-Up Request,Dead animal,67
+2021-08-01,Fly Dumping Complaint,Fly dumping,830
+2021-08-01,Garbage Cart Maintenance,Garbage cart,15073
+2021-08-01,Graffiti Removal Request,Graffiti,466
+2021-08-01,Pothole in Street Complaint,Pothole,3700
+2021-08-01,Rodent Baiting/Rat Complaint,Rodents,5441
+2021-08-01,Street Light Out Complaint,Street light,850
+2021-08-01,Traffic Signal Out Complaint,Traffic signal,1458
+2021-08-01,Tree Debris Clean-Up Request,Tree debris,947
+2021-09-01,Abandoned Vehicle Complaint,Abandoned vehicle,7218
+2021-09-01,Dead Animal Pick-Up Request,Dead animal,43
+2021-09-01,Fly Dumping Complaint,Fly dumping,676
+2021-09-01,Garbage Cart Maintenance,Garbage cart,15739
+2021-09-01,Graffiti Removal Request,Graffiti,351
+2021-09-01,Pothole in Street Complaint,Pothole,4183
+2021-09-01,Rodent Baiting/Rat Complaint,Rodents,3844
+2021-09-01,Street Light Out Complaint,Street light,1005
+2021-09-01,Traffic Signal Out Complaint,Traffic signal,1478
+2021-09-01,Tree Debris Clean-Up Request,Tree debris,411
+2021-10-01,Abandoned Vehicle Complaint,Abandoned vehicle,7291
+2021-10-01,Dead Animal Pick-Up Request,Dead animal,62
+2021-10-01,Fly Dumping Complaint,Fly dumping,743
+2021-10-01,Garbage Cart Maintenance,Garbage cart,13301
+2021-10-01,Graffiti Removal Request,Graffiti,333
+2021-10-01,Pothole in Street Complaint,Pothole,4341
+2021-10-01,Rodent Baiting/Rat Complaint,Rodents,3913
+2021-10-01,Street Light Out Complaint,Street light,597
+2021-10-01,Traffic Signal Out Complaint,Traffic signal,1523
+2021-10-01,Tree Debris Clean-Up Request,Tree debris,262
+2021-11-01,Abandoned Vehicle Complaint,Abandoned vehicle,7127
+2021-11-01,Dead Animal Pick-Up Request,Dead animal,49
+2021-11-01,Fly Dumping Complaint,Fly dumping,445
+2021-11-01,Garbage Cart Maintenance,Garbage cart,10533
+2021-11-01,Graffiti Removal Request,Graffiti,300
+2021-11-01,Pothole in Street Complaint,Pothole,4429
+2021-11-01,Rodent Baiting/Rat Complaint,Rodents,3901
+2021-11-01,Street Light Out Complaint,Street light,1504
+2021-11-01,Traffic Signal Out Complaint,Traffic signal,1587
+2021-11-01,Tree Debris Clean-Up Request,Tree debris,1157
+2021-12-01,Abandoned Vehicle Complaint,Abandoned vehicle,7442
+2021-12-01,Dead Animal Pick-Up Request,Dead animal,30
+2021-12-01,Fly Dumping Complaint,Fly dumping,536
+2021-12-01,Garbage Cart Maintenance,Garbage cart,4547
+2021-12-01,Graffiti Removal Request,Graffiti,409
+2021-12-01,Pothole in Street Complaint,Pothole,4135
+2021-12-01,Rodent Baiting/Rat Complaint,Rodents,646
+2021-12-01,Street Light Out Complaint,Street light,735
+2021-12-01,Traffic Signal Out Complaint,Traffic signal,1696
+2021-12-01,Tree Debris Clean-Up Request,Tree debris,125
+2022-01-01,Abandoned Vehicle Complaint,Abandoned vehicle,8140
+2022-01-01,Dead Animal Pick-Up Request,Dead animal,30
+2022-01-01,Fly Dumping Complaint,Fly dumping,278
+2022-01-01,Garbage Cart Maintenance,Garbage cart,3734
+2022-01-01,Graffiti Removal Request,Graffiti,435
+2022-01-01,Pothole in Street Complaint,Pothole,2941
+2022-01-01,Rodent Baiting/Rat Complaint,Rodents,281
+2022-01-01,Street Light Out Complaint,Street light,859
+2022-01-01,Traffic Signal Out Complaint,Traffic signal,1807
+2022-01-01,Tree Debris Clean-Up Request,Tree debris,322
+2022-02-01,Abandoned Vehicle Complaint,Abandoned vehicle,8550
+2022-02-01,Dead Animal Pick-Up Request,Dead animal,5
+2022-02-01,Fly Dumping Complaint,Fly dumping,169
+2022-02-01,Garbage Cart Maintenance,Garbage cart,4638
+2022-02-01,Graffiti Removal Request,Graffiti,365
+2022-02-01,Pothole in Street Complaint,Pothole,1308
+2022-02-01,Rodent Baiting/Rat Complaint,Rodents,266
+2022-02-01,Street Light Out Complaint,Street light,658
+2022-02-01,Traffic Signal Out Complaint,Traffic signal,1862
+2022-02-01,Tree Debris Clean-Up Request,Tree debris,29
+2022-03-01,Abandoned Vehicle Complaint,Abandoned vehicle,9918
+2022-03-01,Dead Animal Pick-Up Request,Dead animal,21
+2022-03-01,Fly Dumping Complaint,Fly dumping,351
+2022-03-01,Garbage Cart Maintenance,Garbage cart,2469
+2022-03-01,Graffiti Removal Request,Graffiti,388
+2022-03-01,Pothole in Street Complaint,Pothole,2640
+2022-03-01,Rodent Baiting/Rat Complaint,Rodents,151
+2022-03-01,Street Light Out Complaint,Street light,1262
+2022-03-01,Traffic Signal Out Complaint,Traffic signal,1901
+2022-03-01,Tree Debris Clean-Up Request,Tree debris,93
+2022-04-01,Abandoned Vehicle Complaint,Abandoned vehicle,10890
+2022-04-01,Dead Animal Pick-Up Request,Dead animal,30
+2022-04-01,Fly Dumping Complaint,Fly dumping,487
+2022-04-01,Garbage Cart Maintenance,Garbage cart,1685
+2022-04-01,Graffiti Removal Request,Graffiti,172
+2022-04-01,Pothole in Street Complaint,Pothole,3715
+2022-04-01,Rodent Baiting/Rat Complaint,Rodents,233
+2022-04-01,Street Light Out Complaint,Street light,1077
+2022-04-01,Traffic Signal Out Complaint,Traffic signal,1952
+2022-04-01,Tree Debris Clean-Up Request,Tree debris,323
+2022-05-01,Abandoned Vehicle Complaint,Abandoned vehicle,9878
+2022-05-01,Dead Animal Pick-Up Request,Dead animal,43
+2022-05-01,Fly Dumping Complaint,Fly dumping,524
+2022-05-01,Garbage Cart Maintenance,Garbage cart,1088
+2022-05-01,Graffiti Removal Request,Graffiti,377
+2022-05-01,Pothole in Street Complaint,Pothole,3868
+2022-05-01,Rodent Baiting/Rat Complaint,Rodents,477
+2022-05-01,Street Light Out Complaint,Street light,1070
+2022-05-01,Traffic Signal Out Complaint,Traffic signal,1996
+2022-05-01,Tree Debris Clean-Up Request,Tree debris,467
+2022-06-01,Abandoned Vehicle Complaint,Abandoned vehicle,9237
+2022-06-01,Dead Animal Pick-Up Request,Dead animal,118
+2022-06-01,Fly Dumping Complaint,Fly dumping,863
+2022-06-01,Garbage Cart Maintenance,Garbage cart,1750
+2022-06-01,Graffiti Removal Request,Graffiti,481
+2022-06-01,Pothole in Street Complaint,Pothole,4846
+2022-06-01,Rodent Baiting/Rat Complaint,Rodents,904
+2022-06-01,Street Light Out Complaint,Street light,1518
+2022-06-01,Traffic Signal Out Complaint,Traffic signal,2054
+2022-06-01,Tree Debris Clean-Up Request,Tree debris,612
+2022-07-01,Abandoned Vehicle Complaint,Abandoned vehicle,9409
+2022-07-01,Dead Animal Pick-Up Request,Dead animal,50
+2022-07-01,Fly Dumping Complaint,Fly dumping,1122
+2022-07-01,Garbage Cart Maintenance,Garbage cart,3218
+2022-07-01,Graffiti Removal Request,Graffiti,340
+2022-07-01,Pothole in Street Complaint,Pothole,4908
+2022-07-01,Rodent Baiting/Rat Complaint,Rodents,2625
+2022-07-01,Street Light Out Complaint,Street light,1814
+2022-07-01,Traffic Signal Out Complaint,Traffic signal,2016
+2022-07-01,Tree Debris Clean-Up Request,Tree debris,234
+2022-08-01,Abandoned Vehicle Complaint,Abandoned vehicle,9733
+2022-08-01,Dead Animal Pick-Up Request,Dead animal,106
+2022-08-01,Fly Dumping Complaint,Fly dumping,800
+2022-08-01,Garbage Cart Maintenance,Garbage cart,6937
+2022-08-01,Graffiti Removal Request,Graffiti,620
+2022-08-01,Pothole in Street Complaint,Pothole,3222
+2022-08-01,Rodent Baiting/Rat Complaint,Rodents,2810
+2022-08-01,Street Light Out Complaint,Street light,2275
+2022-08-01,Traffic Signal Out Complaint,Traffic signal,2018
+2022-08-01,Tree Debris Clean-Up Request,Tree debris,1009
+2022-09-01,Abandoned Vehicle Complaint,Abandoned vehicle,9848
+2022-09-01,Dead Animal Pick-Up Request,Dead animal,43
+2022-09-01,Fly Dumping Complaint,Fly dumping,611
+2022-09-01,Garbage Cart Maintenance,Garbage cart,8852
+2022-09-01,Graffiti Removal Request,Graffiti,345
+2022-09-01,Pothole in Street Complaint,Pothole,3028
+2022-09-01,Rodent Baiting/Rat Complaint,Rodents,2082
+2022-09-01,Street Light Out Complaint,Street light,2516
+2022-09-01,Traffic Signal Out Complaint,Traffic signal,2046
+2022-09-01,Tree Debris Clean-Up Request,Tree debris,2419
+2022-10-01,Abandoned Vehicle Complaint,Abandoned vehicle,9628
+2022-10-01,Dead Animal Pick-Up Request,Dead animal,30
+2022-10-01,Fly Dumping Complaint,Fly dumping,348
+2022-10-01,Garbage Cart Maintenance,Garbage cart,6698
+2022-10-01,Graffiti Removal Request,Graffiti,225
+2022-10-01,Pothole in Street Complaint,Pothole,2873
+2022-10-01,Rodent Baiting/Rat Complaint,Rodents,2143
+2022-10-01,Street Light Out Complaint,Street light,2176
+2022-10-01,Traffic Signal Out Complaint,Traffic signal,1973
+2022-10-01,Tree Debris Clean-Up Request,Tree debris,91
+2022-11-01,Abandoned Vehicle Complaint,Abandoned vehicle,9347
+2022-11-01,Dead Animal Pick-Up Request,Dead animal,58
+2022-11-01,Fly Dumping Complaint,Fly dumping,292
+2022-11-01,Garbage Cart Maintenance,Garbage cart,3880
+2022-11-01,Graffiti Removal Request,Graffiti,446
+2022-11-01,Pothole in Street Complaint,Pothole,2333
+2022-11-01,Rodent Baiting/Rat Complaint,Rodents,2154
+2022-11-01,Street Light Out Complaint,Street light,2013
+2022-11-01,Traffic Signal Out Complaint,Traffic signal,1782
+2022-11-01,Tree Debris Clean-Up Request,Tree debris,114
+2022-12-01,Abandoned Vehicle Complaint,Abandoned vehicle,9601
+2022-12-01,Dead Animal Pick-Up Request,Dead animal,16
+2022-12-01,Fly Dumping Complaint,Fly dumping,233
+2022-12-01,Garbage Cart Maintenance,Garbage cart,2745
+2022-12-01,Graffiti Removal Request,Graffiti,323
+2022-12-01,Pothole in Street Complaint,Pothole,1572
+2022-12-01,Rodent Baiting/Rat Complaint,Rodents,592
+2022-12-01,Street Light Out Complaint,Street light,2024
+2022-12-01,Traffic Signal Out Complaint,Traffic signal,1586
+2022-12-01,Tree Debris Clean-Up Request,Tree debris,66
+2023-01-01,Abandoned Vehicle Complaint,Abandoned vehicle,8662
+2023-01-01,Dead Animal Pick-Up Request,Dead animal,36
+2023-01-01,Fly Dumping Complaint,Fly dumping,219
+2023-01-01,Garbage Cart Maintenance,Garbage cart,1199
+2023-01-01,Graffiti Removal Request,Graffiti,374
+2023-01-01,Pothole in Street Complaint,Pothole,531
+2023-01-01,Rodent Baiting/Rat Complaint,Rodents,162
+2023-01-01,Street Light Out Complaint,Street light,1508
+2023-01-01,Traffic Signal Out Complaint,Traffic signal,1641
+2023-01-01,Tree Debris Clean-Up Request,Tree debris,44
+2023-02-01,Abandoned Vehicle Complaint,Abandoned vehicle,7781
+2023-02-01,Dead Animal Pick-Up Request,Dead animal,6
+2023-02-01,Fly Dumping Complaint,Fly dumping,161
+2023-02-01,Garbage Cart Maintenance,Garbage cart,810
+2023-02-01,Graffiti Removal Request,Graffiti,213
+2023-02-01,Pothole in Street Complaint,Pothole,974
+2023-02-01,Rodent Baiting/Rat Complaint,Rodents,90
+2023-02-01,Street Light Out Complaint,Street light,1153
+2023-02-01,Traffic Signal Out Complaint,Traffic signal,1782
+2023-02-01,Tree Debris Clean-Up Request,Tree debris,203
+2023-03-01,Abandoned Vehicle Complaint,Abandoned vehicle,7810
+2023-03-01,Dead Animal Pick-Up Request,Dead animal,16
+2023-03-01,Fly Dumping Complaint,Fly dumping,202
+2023-03-01,Garbage Cart Maintenance,Garbage cart,1906
+2023-03-01,Graffiti Removal Request,Graffiti,339
+2023-03-01,Pothole in Street Complaint,Pothole,1654
+2023-03-01,Rodent Baiting/Rat Complaint,Rodents,167
+2023-03-01,Street Light Out Complaint,Street light,1679
+2023-03-01,Traffic Signal Out Complaint,Traffic signal,1816
+2023-03-01,Tree Debris Clean-Up Request,Tree debris,64
+2023-04-01,Abandoned Vehicle Complaint,Abandoned vehicle,7724
+2023-04-01,Dead Animal Pick-Up Request,Dead animal,14
+2023-04-01,Fly Dumping Complaint,Fly dumping,261
+2023-04-01,Garbage Cart Maintenance,Garbage cart,1134
+2023-04-01,Graffiti Removal Request,Graffiti,229
+2023-04-01,Pothole in Street Complaint,Pothole,1189
+2023-04-01,Rodent Baiting/Rat Complaint,Rodents,156
+2023-04-01,Street Light Out Complaint,Street light,1253
+2023-04-01,Traffic Signal Out Complaint,Traffic signal,1890
+2023-04-01,Tree Debris Clean-Up Request,Tree debris,213
+2023-05-01,Abandoned Vehicle Complaint,Abandoned vehicle,7213
+2023-05-01,Dead Animal Pick-Up Request,Dead animal,69
+2023-05-01,Fly Dumping Complaint,Fly dumping,526
+2023-05-01,Garbage Cart Maintenance,Garbage cart,928
+2023-05-01,Graffiti Removal Request,Graffiti,466
+2023-05-01,Pothole in Street Complaint,Pothole,1898
+2023-05-01,Rodent Baiting/Rat Complaint,Rodents,302
+2023-05-01,Street Light Out Complaint,Street light,1338
+2023-05-01,Traffic Signal Out Complaint,Traffic signal,1913
+2023-05-01,Tree Debris Clean-Up Request,Tree debris,71
+2023-06-01,Abandoned Vehicle Complaint,Abandoned vehicle,7576
+2023-06-01,Dead Animal Pick-Up Request,Dead animal,77
+2023-06-01,Fly Dumping Complaint,Fly dumping,580
+2023-06-01,Garbage Cart Maintenance,Garbage cart,1087
+2023-06-01,Graffiti Removal Request,Graffiti,347
+2023-06-01,Pothole in Street Complaint,Pothole,2223
+2023-06-01,Rodent Baiting/Rat Complaint,Rodents,467
+2023-06-01,Street Light Out Complaint,Street light,1295
+2023-06-01,Traffic Signal Out Complaint,Traffic signal,1914
+2023-06-01,Tree Debris Clean-Up Request,Tree debris,168
+2023-07-01,Abandoned Vehicle Complaint,Abandoned vehicle,7988
+2023-07-01,Dead Animal Pick-Up Request,Dead animal,29
+2023-07-01,Fly Dumping Complaint,Fly dumping,632
+2023-07-01,Garbage Cart Maintenance,Garbage cart,1635
+2023-07-01,Graffiti Removal Request,Graffiti,219
+2023-07-01,Pothole in Street Complaint,Pothole,2171
+2023-07-01,Rodent Baiting/Rat Complaint,Rodents,733
+2023-07-01,Street Light Out Complaint,Street light,1374
+2023-07-01,Traffic Signal Out Complaint,Traffic signal,1991
+2023-07-01,Tree Debris Clean-Up Request,Tree debris,428
+2023-08-01,Abandoned Vehicle Complaint,Abandoned vehicle,7612
+2023-08-01,Dead Animal Pick-Up Request,Dead animal,116
+2023-08-01,Fly Dumping Complaint,Fly dumping,695
+2023-08-01,Garbage Cart Maintenance,Garbage cart,4093
+2023-08-01,Graffiti Removal Request,Graffiti,483
+2023-08-01,Pothole in Street Complaint,Pothole,2054
+2023-08-01,Rodent Baiting/Rat Complaint,Rodents,2013
+2023-08-01,Street Light Out Complaint,Street light,1508
+2023-08-01,Traffic Signal Out Complaint,Traffic signal,2078
+2023-08-01,Tree Debris Clean-Up Request,Tree debris,778
+2023-09-01,Abandoned Vehicle Complaint,Abandoned vehicle,7809
+2023-09-01,Dead Animal Pick-Up Request,Dead animal,45
+2023-09-01,Fly Dumping Complaint,Fly dumping,898
+2023-09-01,Garbage Cart Maintenance,Garbage cart,4969
+2023-09-01,Graffiti Removal Request,Graffiti,288
+2023-09-01,Pothole in Street Complaint,Pothole,1811
+2023-09-01,Rodent Baiting/Rat Complaint,Rodents,3212
+2023-09-01,Street Light Out Complaint,Street light,1519
+2023-09-01,Traffic Signal Out Complaint,Traffic signal,1946
+2023-09-01,Tree Debris Clean-Up Request,Tree debris,640
+2023-10-01,Abandoned Vehicle Complaint,Abandoned vehicle,7439
+2023-10-01,Dead Animal Pick-Up Request,Dead animal,105
+2023-10-01,Fly Dumping Complaint,Fly dumping,824
+2023-10-01,Garbage Cart Maintenance,Garbage cart,3684
+2023-10-01,Graffiti Removal Request,Graffiti,340
+2023-10-01,Pothole in Street Complaint,Pothole,1503
+2023-10-01,Rodent Baiting/Rat Complaint,Rodents,3517
+2023-10-01,Street Light Out Complaint,Street light,1271
+2023-10-01,Traffic Signal Out Complaint,Traffic signal,2046
+2023-10-01,Tree Debris Clean-Up Request,Tree debris,528
+2023-11-01,Abandoned Vehicle Complaint,Abandoned vehicle,7526
+2023-11-01,Dead Animal Pick-Up Request,Dead animal,23
+2023-11-01,Fly Dumping Complaint,Fly dumping,541
+2023-11-01,Garbage Cart Maintenance,Garbage cart,2316
+2023-11-01,Graffiti Removal Request,Graffiti,281
+2023-11-01,Pothole in Street Complaint,Pothole,1489
+2023-11-01,Rodent Baiting/Rat Complaint,Rodents,2772
+2023-11-01,Street Light Out Complaint,Street light,1124
+2023-11-01,Traffic Signal Out Complaint,Traffic signal,2139
+2023-11-01,Tree Debris Clean-Up Request,Tree debris,155
+2023-12-01,Abandoned Vehicle Complaint,Abandoned vehicle,7951
+2023-12-01,Dead Animal Pick-Up Request,Dead animal,37
+2023-12-01,Fly Dumping Complaint,Fly dumping,247
+2023-12-01,Garbage Cart Maintenance,Garbage cart,1785
+2023-12-01,Graffiti Removal Request,Graffiti,290
+2023-12-01,Pothole in Street Complaint,Pothole,572
+2023-12-01,Rodent Baiting/Rat Complaint,Rodents,1243
+2023-12-01,Street Light Out Complaint,Street light,1077
+2023-12-01,Traffic Signal Out Complaint,Traffic signal,2074
+2023-12-01,Tree Debris Clean-Up Request,Tree debris,72
+2024-01-01,Abandoned Vehicle Complaint,Abandoned vehicle,8269
+2024-01-01,Dead Animal Pick-Up Request,Dead animal,59
+2024-01-01,Fly Dumping Complaint,Fly dumping,247
+2024-01-01,Garbage Cart Maintenance,Garbage cart,911
+2024-01-01,Graffiti Removal Request,Graffiti,333
+2024-01-01,Pothole in Street Complaint,Pothole,596
+2024-01-01,Rodent Baiting/Rat Complaint,Rodents,209
+2024-01-01,Street Light Out Complaint,Street light,1053
+2024-01-01,Traffic Signal Out Complaint,Traffic signal,2108
+2024-01-01,Tree Debris Clean-Up Request,Tree debris,80
+2024-02-01,Abandoned Vehicle Complaint,Abandoned vehicle,8854
+2024-02-01,Dead Animal Pick-Up Request,Dead animal,38
+2024-02-01,Fly Dumping Complaint,Fly dumping,146
+2024-02-01,Garbage Cart Maintenance,Garbage cart,1200
+2024-02-01,Graffiti Removal Request,Graffiti,339
+2024-02-01,Pothole in Street Complaint,Pothole,1342
+2024-02-01,Rodent Baiting/Rat Complaint,Rodents,252
+2024-02-01,Street Light Out Complaint,Street light,1355
+2024-02-01,Traffic Signal Out Complaint,Traffic signal,2275
+2024-02-01,Tree Debris Clean-Up Request,Tree debris,108
+2024-03-01,Abandoned Vehicle Complaint,Abandoned vehicle,9059
+2024-03-01,Dead Animal Pick-Up Request,Dead animal,16
+2024-03-01,Fly Dumping Complaint,Fly dumping,218
+2024-03-01,Garbage Cart Maintenance,Garbage cart,1098
+2024-03-01,Graffiti Removal Request,Graffiti,264
+2024-03-01,Pothole in Street Complaint,Pothole,494
+2024-03-01,Rodent Baiting/Rat Complaint,Rodents,121
+2024-03-01,Street Light Out Complaint,Street light,1212
+2024-03-01,Traffic Signal Out Complaint,Traffic signal,2317
+2024-03-01,Tree Debris Clean-Up Request,Tree debris,158
+2024-04-01,Abandoned Vehicle Complaint,Abandoned vehicle,9366
+2024-04-01,Dead Animal Pick-Up Request,Dead animal,76
+2024-04-01,Fly Dumping Complaint,Fly dumping,335
+2024-04-01,Garbage Cart Maintenance,Garbage cart,860
+2024-04-01,Graffiti Removal Request,Graffiti,598
+2024-04-01,Pothole in Street Complaint,Pothole,968
+2024-04-01,Rodent Baiting/Rat Complaint,Rodents,194
+2024-04-01,Street Light Out Complaint,Street light,1250
+2024-04-01,Traffic Signal Out Complaint,Traffic signal,2491
+2024-04-01,Tree Debris Clean-Up Request,Tree debris,510
+2024-05-01,Abandoned Vehicle Complaint,Abandoned vehicle,8600
+2024-05-01,Dead Animal Pick-Up Request,Dead animal,57
+2024-05-01,Fly Dumping Complaint,Fly dumping,398
+2024-05-01,Garbage Cart Maintenance,Garbage cart,1126
+2024-05-01,Graffiti Removal Request,Graffiti,665
+2024-05-01,Pothole in Street Complaint,Pothole,1856
+2024-05-01,Rodent Baiting/Rat Complaint,Rodents,319
+2024-05-01,Street Light Out Complaint,Street light,1419
+2024-05-01,Traffic Signal Out Complaint,Traffic signal,2530
+2024-05-01,Tree Debris Clean-Up Request,Tree debris,706
+2024-06-01,Abandoned Vehicle Complaint,Abandoned vehicle,8360
+2024-06-01,Dead Animal Pick-Up Request,Dead animal,39
+2024-06-01,Fly Dumping Complaint,Fly dumping,475
+2024-06-01,Garbage Cart Maintenance,Garbage cart,1304
+2024-06-01,Graffiti Removal Request,Graffiti,581
+2024-06-01,Pothole in Street Complaint,Pothole,3089
+2024-06-01,Rodent Baiting/Rat Complaint,Rodents,541
+2024-06-01,Street Light Out Complaint,Street light,1365
+2024-06-01,Traffic Signal Out Complaint,Traffic signal,2571
+2024-06-01,Tree Debris Clean-Up Request,Tree debris,363
+2024-07-01,Abandoned Vehicle Complaint,Abandoned vehicle,8491
+2024-07-01,Dead Animal Pick-Up Request,Dead animal,115
+2024-07-01,Fly Dumping Complaint,Fly dumping,662
+2024-07-01,Garbage Cart Maintenance,Garbage cart,2238
+2024-07-01,Graffiti Removal Request,Graffiti,653
+2024-07-01,Pothole in Street Complaint,Pothole,4206
+2024-07-01,Rodent Baiting/Rat Complaint,Rodents,1097
+2024-07-01,Street Light Out Complaint,Street light,1674
+2024-07-01,Traffic Signal Out Complaint,Traffic signal,2682
+2024-07-01,Tree Debris Clean-Up Request,Tree debris,1329
+2024-08-01,Abandoned Vehicle Complaint,Abandoned vehicle,8328
+2024-08-01,Dead Animal Pick-Up Request,Dead animal,117
+2024-08-01,Fly Dumping Complaint,Fly dumping,820
+2024-08-01,Garbage Cart Maintenance,Garbage cart,2734
+2024-08-01,Graffiti Removal Request,Graffiti,397
+2024-08-01,Pothole in Street Complaint,Pothole,4733
+2024-08-01,Rodent Baiting/Rat Complaint,Rodents,1249
+2024-08-01,Street Light Out Complaint,Street light,1838
+2024-08-01,Traffic Signal Out Complaint,Traffic signal,2739
+2024-08-01,Tree Debris Clean-Up Request,Tree debris,1129
+2024-09-01,Abandoned Vehicle Complaint,Abandoned vehicle,8792
+2024-09-01,Dead Animal Pick-Up Request,Dead animal,111
+2024-09-01,Fly Dumping Complaint,Fly dumping,786
+2024-09-01,Garbage Cart Maintenance,Garbage cart,3793
+2024-09-01,Graffiti Removal Request,Graffiti,380
+2024-09-01,Pothole in Street Complaint,Pothole,4090
+2024-09-01,Rodent Baiting/Rat Complaint,Rodents,1314
+2024-09-01,Street Light Out Complaint,Street light,1799
+2024-09-01,Traffic Signal Out Complaint,Traffic signal,2735
+2024-09-01,Tree Debris Clean-Up Request,Tree debris,1597
+2024-10-01,Abandoned Vehicle Complaint,Abandoned vehicle,9406
+2024-10-01,Dead Animal Pick-Up Request,Dead animal,179
+2024-10-01,Fly Dumping Complaint,Fly dumping,593
+2024-10-01,Garbage Cart Maintenance,Garbage cart,3421
+2024-10-01,Graffiti Removal Request,Graffiti,593
+2024-10-01,Pothole in Street Complaint,Pothole,4118
+2024-10-01,Rodent Baiting/Rat Complaint,Rodents,1479
+2024-10-01,Street Light Out Complaint,Street light,1778
+2024-10-01,Traffic Signal Out Complaint,Traffic signal,2992
+2024-10-01,Tree Debris Clean-Up Request,Tree debris,2985
+2024-11-01,Abandoned Vehicle Complaint,Abandoned vehicle,7888
+2024-11-01,Dead Animal Pick-Up Request,Dead animal,41
+2024-11-01,Fly Dumping Complaint,Fly dumping,375
+2024-11-01,Garbage Cart Maintenance,Garbage cart,3003
+2024-11-01,Graffiti Removal Request,Graffiti,498
+2024-11-01,Pothole in Street Complaint,Pothole,4019
+2024-11-01,Rodent Baiting/Rat Complaint,Rodents,1064
+2024-11-01,Street Light Out Complaint,Street light,1399
+2024-11-01,Traffic Signal Out Complaint,Traffic signal,3096
+2024-11-01,Tree Debris Clean-Up Request,Tree debris,658
+2024-12-01,Abandoned Vehicle Complaint,Abandoned vehicle,8202
+2024-12-01,Dead Animal Pick-Up Request,Dead animal,37
+2024-12-01,Fly Dumping Complaint,Fly dumping,301
+2024-12-01,Garbage Cart Maintenance,Garbage cart,1379
+2024-12-01,Graffiti Removal Request,Graffiti,544
+2024-12-01,Pothole in Street Complaint,Pothole,3590
+2024-12-01,Rodent Baiting/Rat Complaint,Rodents,132
+2024-12-01,Street Light Out Complaint,Street light,1547
+2024-12-01,Traffic Signal Out Complaint,Traffic signal,3145
+2024-12-01,Tree Debris Clean-Up Request,Tree debris,74
+2025-01-01,Abandoned Vehicle Complaint,Abandoned vehicle,8342
+2025-01-01,Dead Animal Pick-Up Request,Dead animal,22
+2025-01-01,Fly Dumping Complaint,Fly dumping,317
+2025-01-01,Garbage Cart Maintenance,Garbage cart,1737
+2025-01-01,Graffiti Removal Request,Graffiti,580
+2025-01-01,Pothole in Street Complaint,Pothole,2949
+2025-01-01,Rodent Baiting/Rat Complaint,Rodents,102
+2025-01-01,Street Light Out Complaint,Street light,1446
+2025-01-01,Traffic Signal Out Complaint,Traffic signal,3303
+2025-01-01,Tree Debris Clean-Up Request,Tree debris,41
+2025-02-01,Abandoned Vehicle Complaint,Abandoned vehicle,9183
+2025-02-01,Dead Animal Pick-Up Request,Dead animal,24
+2025-02-01,Fly Dumping Complaint,Fly dumping,238
+2025-02-01,Garbage Cart Maintenance,Garbage cart,1790
+2025-02-01,Graffiti Removal Request,Graffiti,500
+2025-02-01,Pothole in Street Complaint,Pothole,1598
+2025-02-01,Rodent Baiting/Rat Complaint,Rodents,107
+2025-02-01,Street Light Out Complaint,Street light,1498
+2025-02-01,Traffic Signal Out Complaint,Traffic signal,3311
+2025-02-01,Tree Debris Clean-Up Request,Tree debris,55
+2025-03-01,Abandoned Vehicle Complaint,Abandoned vehicle,10260
+2025-03-01,Dead Animal Pick-Up Request,Dead animal,41
+2025-03-01,Fly Dumping Complaint,Fly dumping,294
+2025-03-01,Garbage Cart Maintenance,Garbage cart,956
+2025-03-01,Graffiti Removal Request,Graffiti,504
+2025-03-01,Pothole in Street Complaint,Pothole,1133
+2025-03-01,Rodent Baiting/Rat Complaint,Rodents,91
+2025-03-01,Street Light Out Complaint,Street light,1380
+2025-03-01,Traffic Signal Out Complaint,Traffic signal,3174
+2025-03-01,Tree Debris Clean-Up Request,Tree debris,61
+2025-04-01,Abandoned Vehicle Complaint,Abandoned vehicle,11224
+2025-04-01,Dead Animal Pick-Up Request,Dead animal,51
+2025-04-01,Fly Dumping Complaint,Fly dumping,485
+2025-04-01,Garbage Cart Maintenance,Garbage cart,682
+2025-04-01,Graffiti Removal Request,Graffiti,760
+2025-04-01,Pothole in Street Complaint,Pothole,1434
+2025-04-01,Rodent Baiting/Rat Complaint,Rodents,171
+2025-04-01,Street Light Out Complaint,Street light,1581
+2025-04-01,Traffic Signal Out Complaint,Traffic signal,3166
+2025-04-01,Tree Debris Clean-Up Request,Tree debris,450
+2025-05-01,Abandoned Vehicle Complaint,Abandoned vehicle,9556
+2025-05-01,Dead Animal Pick-Up Request,Dead animal,50
+2025-05-01,Fly Dumping Complaint,Fly dumping,416
+2025-05-01,Garbage Cart Maintenance,Garbage cart,1747
+2025-05-01,Graffiti Removal Request,Graffiti,722
+2025-05-01,Pothole in Street Complaint,Pothole,2474
+2025-05-01,Rodent Baiting/Rat Complaint,Rodents,151
+2025-05-01,Street Light Out Complaint,Street light,1548
+2025-05-01,Traffic Signal Out Complaint,Traffic signal,3240
+2025-05-01,Tree Debris Clean-Up Request,Tree debris,854
+2025-06-01,Abandoned Vehicle Complaint,Abandoned vehicle,9983
+2025-06-01,Dead Animal Pick-Up Request,Dead animal,104
+2025-06-01,Fly Dumping Complaint,Fly dumping,581
+2025-06-01,Garbage Cart Maintenance,Garbage cart,2356
+2025-06-01,Graffiti Removal Request,Graffiti,967
+2025-06-01,Pothole in Street Complaint,Pothole,3625
+2025-06-01,Rodent Baiting/Rat Complaint,Rodents,397
+2025-06-01,Street Light Out Complaint,Street light,1821
+2025-06-01,Traffic Signal Out Complaint,Traffic signal,3239
+2025-06-01,Tree Debris Clean-Up Request,Tree debris,1905
+2025-07-01,Abandoned Vehicle Complaint,Abandoned vehicle,10498
+2025-07-01,Dead Animal Pick-Up Request,Dead animal,138
+2025-07-01,Fly Dumping Complaint,Fly dumping,841
+2025-07-01,Garbage Cart Maintenance,Garbage cart,3567
+2025-07-01,Graffiti Removal Request,Graffiti,961
+2025-07-01,Pothole in Street Complaint,Pothole,3981
+2025-07-01,Rodent Baiting/Rat Complaint,Rodents,691
+2025-07-01,Street Light Out Complaint,Street light,1750
+2025-07-01,Traffic Signal Out Complaint,Traffic signal,3196
+2025-07-01,Tree Debris Clean-Up Request,Tree debris,1789
+2025-08-01,Abandoned Vehicle Complaint,Abandoned vehicle,10092
+2025-08-01,Dead Animal Pick-Up Request,Dead animal,63
+2025-08-01,Fly Dumping Complaint,Fly dumping,1179
+2025-08-01,Garbage Cart Maintenance,Garbage cart,5855
+2025-08-01,Graffiti Removal Request,Graffiti,1019
+2025-08-01,Pothole in Street Complaint,Pothole,3617
+2025-08-01,Rodent Baiting/Rat Complaint,Rodents,1187
+2025-08-01,Street Light Out Complaint,Street light,1723
+2025-08-01,Traffic Signal Out Complaint,Traffic signal,3078
+2025-08-01,Tree Debris Clean-Up Request,Tree debris,981
+2025-09-01,Abandoned Vehicle Complaint,Abandoned vehicle,10307
+2025-09-01,Dead Animal Pick-Up Request,Dead animal,176
+2025-09-01,Fly Dumping Complaint,Fly dumping,1227
+2025-09-01,Garbage Cart Maintenance,Garbage cart,7477
+2025-09-01,Graffiti Removal Request,Graffiti,1412
+2025-09-01,Pothole in Street Complaint,Pothole,2843
+2025-09-01,Rodent Baiting/Rat Complaint,Rodents,1668
+2025-09-01,Street Light Out Complaint,Street light,1772
+2025-09-01,Traffic Signal Out Complaint,Traffic signal,2957
+2025-09-01,Tree Debris Clean-Up Request,Tree debris,2187
+2025-10-01,Abandoned Vehicle Complaint,Abandoned vehicle,8778
+2025-10-01,Dead Animal Pick-Up Request,Dead animal,137
+2025-10-01,Fly Dumping Complaint,Fly dumping,904
+2025-10-01,Garbage Cart Maintenance,Garbage cart,5077
+2025-10-01,Graffiti Removal Request,Graffiti,1312
+2025-10-01,Pothole in Street Complaint,Pothole,2541
+2025-10-01,Rodent Baiting/Rat Complaint,Rodents,1295
+2025-10-01,Street Light Out Complaint,Street light,1599
+2025-10-01,Traffic Signal Out Complaint,Traffic signal,2929
+2025-10-01,Tree Debris Clean-Up Request,Tree debris,3060
+2025-11-01,Abandoned Vehicle Complaint,Abandoned vehicle,8890
+2025-11-01,Dead Animal Pick-Up Request,Dead animal,63
+2025-11-01,Fly Dumping Complaint,Fly dumping,633
+2025-11-01,Garbage Cart Maintenance,Garbage cart,4945
+2025-11-01,Graffiti Removal Request,Graffiti,1401
+2025-11-01,Pothole in Street Complaint,Pothole,1775
+2025-11-01,Rodent Baiting/Rat Complaint,Rodents,322
+2025-11-01,Street Light Out Complaint,Street light,1584
+2025-11-01,Traffic Signal Out Complaint,Traffic signal,2831
+2025-11-01,Tree Debris Clean-Up Request,Tree debris,2223
+2025-12-01,Abandoned Vehicle Complaint,Abandoned vehicle,9303
+2025-12-01,Dead Animal Pick-Up Request,Dead animal,57
+2025-12-01,Fly Dumping Complaint,Fly dumping,830
+2025-12-01,Garbage Cart Maintenance,Garbage cart,3589
+2025-12-01,Graffiti Removal Request,Graffiti,1595
+2025-12-01,Pothole in Street Complaint,Pothole,1101
+2025-12-01,Rodent Baiting/Rat Complaint,Rodents,175
+2025-12-01,Street Light Out Complaint,Street light,1843
+2025-12-01,Traffic Signal Out Complaint,Traffic signal,2785
+2025-12-01,Tree Debris Clean-Up Request,Tree debris,1302
+2026-01-01,Abandoned Vehicle Complaint,Abandoned vehicle,10137
+2026-01-01,Dead Animal Pick-Up Request,Dead animal,16
+2026-01-01,Fly Dumping Complaint,Fly dumping,977
+2026-01-01,Garbage Cart Maintenance,Garbage cart,2563
+2026-01-01,Graffiti Removal Request,Graffiti,1522
+2026-01-01,Pothole in Street Complaint,Pothole,636
+2026-01-01,Rodent Baiting/Rat Complaint,Rodents,46
+2026-01-01,Street Light Out Complaint,Street light,1871
+2026-01-01,Traffic Signal Out Complaint,Traffic signal,2669
+2026-01-01,Tree Debris Clean-Up Request,Tree debris,302
+2026-02-01,Abandoned Vehicle Complaint,Abandoned vehicle,8859
+2026-02-01,Dead Animal Pick-Up Request,Dead animal,24
+2026-02-01,Fly Dumping Complaint,Fly dumping,846
+2026-02-01,Garbage Cart Maintenance,Garbage cart,2256
+2026-02-01,Graffiti Removal Request,Graffiti,1571
+2026-02-01,Pothole in Street Complaint,Pothole,1237
+2026-02-01,Rodent Baiting/Rat Complaint,Rodents,87
+2026-02-01,Street Light Out Complaint,Street light,1718
+2026-02-01,Traffic Signal Out Complaint,Traffic signal,2665
+2026-02-01,Tree Debris Clean-Up Request,Tree debris,66
+2026-03-01,Abandoned Vehicle Complaint,Abandoned vehicle,9984
+2026-03-01,Dead Animal Pick-Up Request,Dead animal,92
+2026-03-01,Fly Dumping Complaint,Fly dumping,460
+2026-03-01,Garbage Cart Maintenance,Garbage cart,727
+2026-03-01,Graffiti Removal Request,Graffiti,1724
+2026-03-01,Pothole in Street Complaint,Pothole,1036
+2026-03-01,Rodent Baiting/Rat Complaint,Rodents,197
+2026-03-01,Street Light Out Complaint,Street light,1771
+2026-03-01,Traffic Signal Out Complaint,Traffic signal,2508
+2026-03-01,Tree Debris Clean-Up Request,Tree debris,71
+2026-04-01,Abandoned Vehicle Complaint,Abandoned vehicle,10754
+2026-04-01,Dead Animal Pick-Up Request,Dead animal,53
+2026-04-01,Fly Dumping Complaint,Fly dumping,725
+2026-04-01,Garbage Cart Maintenance,Garbage cart,1380
+2026-04-01,Graffiti Removal Request,Graffiti,1705
+2026-04-01,Pothole in Street Complaint,Pothole,2324
+2026-04-01,Rodent Baiting/Rat Complaint,Rodents,210
+2026-04-01,Street Light Out Complaint,Street light,1867
+2026-04-01,Traffic Signal Out Complaint,Traffic signal,2505
+2026-04-01,Tree Debris Clean-Up Request,Tree debris,706
+2026-05-01,Abandoned Vehicle Complaint,Abandoned vehicle,9998
+2026-05-01,Dead Animal Pick-Up Request,Dead animal,101
+2026-05-01,Fly Dumping Complaint,Fly dumping,963
+2026-05-01,Garbage Cart Maintenance,Garbage cart,3083
+2026-05-01,Graffiti Removal Request,Graffiti,1815
+2026-05-01,Pothole in Street Complaint,Pothole,3603
+2026-05-01,Rodent Baiting/Rat Complaint,Rodents,283
+2026-05-01,Street Light Out Complaint,Street light,1718
+2026-05-01,Traffic Signal Out Complaint,Traffic signal,2507
+2026-05-01,Tree Debris Clean-Up Request,Tree debris,944
+2026-06-01,Abandoned Vehicle Complaint,Abandoned vehicle,9505
+2026-06-01,Dead Animal Pick-Up Request,Dead animal,229
+2026-06-01,Fly Dumping Complaint,Fly dumping,868
+2026-06-01,Garbage Cart Maintenance,Garbage cart,5057
+2026-06-01,Graffiti Removal Request,Graffiti,2066
+2026-06-01,Pothole in Street Complaint,Pothole,3071
+2026-06-01,Rodent Baiting/Rat Complaint,Rodents,663
+2026-06-01,Street Light Out Complaint,Street light,1838
+2026-06-01,Traffic Signal Out Complaint,Traffic signal,2466
+2026-06-01,Tree Debris Clean-Up Request,Tree debris,2448
+2026-07-01,Abandoned Vehicle Complaint,Abandoned vehicle,9511
+2026-07-01,Dead Animal Pick-Up Request,Dead animal,182
+2026-07-01,Fly Dumping Complaint,Fly dumping,886
+2026-07-01,Garbage Cart Maintenance,Garbage cart,5595
+2026-07-01,Graffiti Removal Request,Graffiti,2025
+2026-07-01,Pothole in Street Complaint,Pothole,3757
+2026-07-01,Rodent Baiting/Rat Complaint,Rodents,818
+2026-07-01,Street Light Out Complaint,Street light,2699
+2026-07-01,Traffic Signal Out Complaint,Traffic signal,2565
+2026-07-01,Tree Debris Clean-Up Request,Tree debris,3238
+2026-08-01,Abandoned Vehicle Complaint,Abandoned vehicle,9414
+2026-08-01,Dead Animal Pick-Up Request,Dead animal,189
+2026-08-01,Fly Dumping Complaint,Fly dumping,1243
+2026-08-01,Garbage Cart Maintenance,Garbage cart,7847
+2026-08-01,Graffiti Removal Request,Graffiti,1951
+2026-08-01,Pothole in Street Complaint,Pothole,4409
+2026-08-01,Rodent Baiting/Rat Complaint,Rodents,1556
+2026-08-01,Street Light Out Complaint,Street light,2591
+2026-08-01,Traffic Signal Out Complaint,Traffic signal,2632
+2026-08-01,Tree Debris Clean-Up Request,Tree debris,4079
+2026-09-01,Abandoned Vehicle Complaint,Abandoned vehicle,9482
+2026-09-01,Dead Animal Pick-Up Request,Dead animal,209
+2026-09-01,Fly Dumping Complaint,Fly dumping,1328
+2026-09-01,Garbage Cart Maintenance,Garbage cart,9394
+2026-09-01,Graffiti Removal Request,Graffiti,2155
+2026-09-01,Pothole in Street Complaint,Pothole,5075
+2026-09-01,Rodent Baiting/Rat Complaint,Rodents,1766
+2026-09-01,Street Light Out Complaint,Street light,2033
+2026-09-01,Traffic Signal Out Complaint,Traffic signal,2644
+2026-09-01,Tree Debris Clean-Up Request,Tree debris,2750
+2026-10-01,Abandoned Vehicle Complaint,Abandoned vehicle,9391
+2026-10-01,Dead Animal Pick-Up Request,Dead animal,154
+2026-10-01,Fly Dumping Complaint,Fly dumping,1135
+2026-10-01,Garbage Cart Maintenance,Garbage cart,10712
+2026-10-01,Graffiti Removal Request,Graffiti,2055
+2026-10-01,Pothole in Street Complaint,Pothole,4600
+2026-10-01,Rodent Baiting/Rat Complaint,Rodents,1729
+2026-10-01,Street Light Out Complaint,Street light,1948
+2026-10-01,Traffic Signal Out Complaint,Traffic signal,2630
+2026-10-01,Tree Debris Clean-Up Request,Tree debris,3427
+2026-11-01,Abandoned Vehicle Complaint,Abandoned vehicle,9062
+2026-11-01,Dead Animal Pick-Up Request,Dead animal,123
+2026-11-01,Fly Dumping Complaint,Fly dumping,884
+2026-11-01,Garbage Cart Maintenance,Garbage cart,8311
+2026-11-01,Graffiti Removal Request,Graffiti,2249
+2026-11-01,Pothole in Street Complaint,Pothole,3842
+2026-11-01,Rodent Baiting/Rat Complaint,Rodents,1607
+2026-11-01,Street Light Out Complaint,Street light,1778
+2026-11-01,Traffic Signal Out Complaint,Traffic signal,2648
+2026-11-01,Tree Debris Clean-Up Request,Tree debris,4005
+2026-12-01,Abandoned Vehicle Complaint,Abandoned vehicle,9380
+2026-12-01,Dead Animal Pick-Up Request,Dead animal,117
+2026-12-01,Fly Dumping Complaint,Fly dumping,744
+2026-12-01,Garbage Cart Maintenance,Garbage cart,6903
+2026-12-01,Graffiti Removal Request,Graffiti,2275
+2026-12-01,Pothole in Street Complaint,Pothole,3021
+2026-12-01,Rodent Baiting/Rat Complaint,Rodents,522
+2026-12-01,Street Light Out Complaint,Street light,1907
+2026-12-01,Traffic Signal Out Complaint,Traffic signal,2598
+2026-12-01,Tree Debris Clean-Up Request,Tree debris,2801

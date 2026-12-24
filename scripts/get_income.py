@@ -3,8 +3,6 @@
 Source: CMAP Community Data Snapshots, 2026 release (2020-2024 American Community Survey),
 table CCA_2026 on the CMAP Data Hub. CMAP estimates community-area medians from grouped
 income ranges, so treat median_income as approximate.
-
-Run from the repository folder:  python scripts/get_income.py
 """
 from pathlib import Path
 

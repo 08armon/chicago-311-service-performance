@@ -1,0 +1,11 @@
+sr_type,short_label,program,benchmark_days
+Abandoned Vehicle Complaint,Abandoned vehicle,Streets,10.0
+Dead Animal Pick-Up Request,Dead animal,Sanitation,2.0
+Fly Dumping Complaint,Fly dumping,Sanitation,6.0
+Garbage Cart Maintenance,Garbage cart,Sanitation,16.0
+Graffiti Removal Request,Graffiti,Sanitation,1.0
+Pothole in Street Complaint,Pothole,Streets,7.0
+Rodent Baiting/Rat Complaint,Rodents,Sanitation,7.0
+Street Light Out Complaint,Street light,Lighting,4.0
+Traffic Signal Out Complaint,Traffic signal,Traffic,1.0
+Tree Debris Clean-Up Request,Tree debris,Forestry,3.0

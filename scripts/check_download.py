@@ -1,7 +1,4 @@
-"""Quick checks after the download: rows per year, and whether every studied request type was found.
-
-Run from the repository folder:  python scripts/check_download.py
-"""
+"""Rows per year in data/raw, and a row count for each studied request type."""
 from pathlib import Path
 
 import duckdb
@@ -19,17 +16,17 @@ print("Rows per year")
 print(con.sql("""
     select substr(created_date, 1, 4) as year, count(*) as rows
     from raw group by 1 order by 1
-"""))
+""").df().to_string(index=False))
 
-print("Studied request types (a count of 0 means the name in request_types.csv doesn't match the data)")
+print("\nStudied request types (0 rows = name in request_types.csv not found in the data)")
 result = con.sql(f"""
     select t.sr_type, t.short_label, count(r.sr_type) as rows
     from read_csv('{TYPES}', header = true) t
     left join raw r using (sr_type)
     group by all
     order by rows desc
-""")
-print(result)
+""").df()
+print(result.to_string(index=False))
 
-missing = [row[0] for row in result.fetchall() if row[2] == 0]
+missing = result.loc[result["rows"] == 0, "sr_type"].tolist()
 print("All 12 types found." if not missing else f"NOT FOUND: {missing}")

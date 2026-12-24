@@ -1,0 +1,78 @@
+community_area,community_name,population,median_income,income_quintile
+1,Rogers Park,54173,60916.0,2
+2,West Ridge,78373,70823.0,3
+3,Uptown,56344,70067.0,3
+4,Lincoln Square,41651,92490.0,4
+5,North Center,36014,145659.0,5
+6,Lake View,102827,105499.0,5
+7,Lincoln Park,67987,137914.0,5
+8,Near North Side,107331,124208.0,5
+9,Edison Park,11558,128066.0,5
+10,Norwood Park,39840,110554.0,5
+11,Jefferson Park,26649,96870.0,5
+12,Forest Glen,19901,131665.0,5
+13,North Park,18356,77173.0,4
+14,Albany Park,45538,86513.0,4
+15,Portage Park,63031,90361.0,4
+16,Irving Park,53332,91411.0,4
+17,Dunning,41233,87411.0,4
+18,Montclare,14280,72340.0,3
+19,Belmont Cragin,72088,68284.0,3
+20,Hermosa,22576,70767.0,3
+21,Avondale,35533,93916.0,4
+22,Logan Square,71192,107916.0,5
+23,Humboldt Park,56153,56531.0,2
+24,West Town,88164,141208.0,5
+25,Austin,97452,47533.0,2
+26,West Garfield Park,15096,38642.0,1
+27,East Garfield Park,20731,37170.0,1
+28,Near West Side,68165,111332.0,5
+29,North Lawndale,33958,42221.0,1
+30,South Lawndale,69884,54569.0,2
+31,Lower West Side,33446,80267.0,4
+32,The Loop,42550,119471.0,5
+33,Near South Side,30482,118170.0,5
+34,Armour Square,13885,45340.0,1
+35,Douglas,21088,46865.0,2
+36,Oakland,6937,27757.0,1
+37,Fuller Park,2345,20240.0,1
+38,Grand Boulevard,25181,50075.0,2
+39,Kenwood,18417,64746.0,3
+40,Washington Park,12313,35737.0,1
+41,Hyde Park,30599,69838.0,3
+42,Woodlawn,23801,39802.0,1
+43,South Shore,53588,44028.0,1
+44,Chatham,29942,43564.0,1
+45,Avalon Park,9024,57863.0,2
+46,South Chicago,27551,40515.0,1
+47,Burnside,2304,46691.0,2
+48,Calumet Heights,11229,65978.0,3
+49,Roseland,36635,48745.0,2
+50,Pullman,6744,62475.0,2
+51,South Deering,12854,39340.0,1
+52,East Side,22613,61942.0,2
+53,West Pullman,24549,54430.0,2
+54,Riverdale,7518,17639.0,1
+55,Hegewisch,8927,65811.0,3
+56,Garfield Ridge,36732,96218.0,4
+57,Archer Heights,13414,67012.0,3
+58,Brighton Park,42994,66071.0,3
+59,McKinley Park,14854,79960.0,4
+60,Bridgeport,33638,74610.0,4
+61,New City,40065,55497.0,2
+62,West Elsdon,17901,75895.0,4
+63,Gage Park,36081,63702.0,2
+64,Clearing,23629,78437.0,4
+65,West Lawn,31942,73123.0,3
+66,Chicago Lawn,54409,53852.0,2
+67,West Englewood,28144,38273.0,1
+68,Englewood,23195,31397.0,1
+69,Greater Grand Crossing,29143,37962.0,1
+70,Ashburn,42007,82235.0,4
+71,Auburn Gresham,43779,47170.0,2
+72,Beverly,19521,132097.0,5
+73,Washington Heights,24851,68129.0,3
+74,Mount Greenwood,19059,115423.0,5
+75,Morgan Park,20873,70808.0,3
+76,O'Hare,14394,83116.0,4
+77,Edgewater,56563,70549.0,3
