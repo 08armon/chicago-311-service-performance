@@ -1,0 +1,163 @@
+sr_type,short_label,month,actual,low,forecast,high,model
+Graffiti Removal Request,Graffiti,2024-12-01,4141,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2025-01-01,4592,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2025-02-01,4475,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2025-03-01,5679,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2025-04-01,5259,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2025-05-01,5539,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2025-06-01,5895,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2025-07-01,5092,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2025-08-01,5108,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2025-09-01,4983,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2025-10-01,5349,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2025-11-01,4566,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2025-12-01,2896,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2026-01-01,3093,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2026-02-01,3503,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2026-03-01,4291,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2026-04-01,4641,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2026-05-01,4725,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2026-06-01,4725,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2026-07-01,4640,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2026-08-01,4912,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2026-09-01,4508,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2026-10-01,4853,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2026-11-01,4152,,,,holt_winters_2021
+Graffiti Removal Request,Graffiti,2026-12-01,,2862,3554,4246,holt_winters_2021
+Graffiti Removal Request,Graffiti,2027-01-01,,3102,3852,4601,holt_winters_2021
+Graffiti Removal Request,Graffiti,2027-02-01,,2906,3609,4311,holt_winters_2021
+Abandoned Vehicle Complaint,Abandoned vehicle,2024-12-01,3514,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2025-01-01,4372,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2025-02-01,4401,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2025-03-01,4591,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2025-04-01,4523,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2025-05-01,4477,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2025-06-01,4229,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2025-07-01,4867,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2025-08-01,4783,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2025-09-01,4648,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2025-10-01,4637,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2025-11-01,3472,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2025-12-01,3929,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2026-01-01,4025,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2026-02-01,4728,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2026-03-01,4861,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2026-04-01,4601,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2026-05-01,4538,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2026-06-01,4274,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2026-07-01,4645,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2026-08-01,4787,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2026-09-01,4479,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2026-10-01,4371,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2026-11-01,3762,,,,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2026-12-01,,3844,4006,4168,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2027-01-01,,4216,4393,4571,holt_winters
+Abandoned Vehicle Complaint,Abandoned vehicle,2027-02-01,,4297,4478,4659,holt_winters
+Garbage Cart Maintenance,Garbage cart,2024-12-01,3069,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2025-01-01,2956,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2025-02-01,2738,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2025-03-01,3881,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2025-04-01,4016,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2025-05-01,4284,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2025-06-01,4788,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2025-07-01,5816,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2025-08-01,5135,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2025-09-01,4379,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2025-10-01,4010,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2025-11-01,3116,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2025-12-01,2838,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2026-01-01,2920,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2026-02-01,2967,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2026-03-01,4122,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2026-04-01,4582,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2026-05-01,4650,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2026-06-01,5128,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2026-07-01,5534,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2026-08-01,5211,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2026-09-01,4860,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2026-10-01,4231,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2026-11-01,3491,,,,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2026-12-01,,3154,3355,3555,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2027-01-01,,3121,3320,3518,holt_winters_2021
+Garbage Cart Maintenance,Garbage cart,2027-02-01,,2898,3083,3267,holt_winters_2021
+Rodent Baiting/Rat Complaint,Rodents,2024-12-01,2192,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2025-01-01,2090,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2025-02-01,2024,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2025-03-01,2696,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2025-04-01,3251,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2025-05-01,3897,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2025-06-01,4640,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2025-07-01,5823,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2025-08-01,5157,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2025-09-01,4929,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2025-10-01,4240,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2025-11-01,2740,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2025-12-01,1566,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2026-01-01,1826,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2026-02-01,2320,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2026-03-01,2822,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2026-04-01,3368,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2026-05-01,4420,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2026-06-01,4639,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2026-07-01,5013,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2026-08-01,4885,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2026-09-01,4727,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2026-10-01,4575,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2026-11-01,3343,,,,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2026-12-01,,1385,1566,1747,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2027-01-01,,1615,1826,2037,seasonal_naive
+Rodent Baiting/Rat Complaint,Rodents,2027-02-01,,2053,2320,2587,seasonal_naive
+Street Light Out Complaint,Street light,2024-12-01,2262,,,,seasonal_naive
+Street Light Out Complaint,Street light,2025-01-01,2650,,,,seasonal_naive
+Street Light Out Complaint,Street light,2025-02-01,2188,,,,seasonal_naive
+Street Light Out Complaint,Street light,2025-03-01,3023,,,,seasonal_naive
+Street Light Out Complaint,Street light,2025-04-01,2604,,,,seasonal_naive
+Street Light Out Complaint,Street light,2025-05-01,3171,,,,seasonal_naive
+Street Light Out Complaint,Street light,2025-06-01,2780,,,,seasonal_naive
+Street Light Out Complaint,Street light,2025-07-01,3026,,,,seasonal_naive
+Street Light Out Complaint,Street light,2025-08-01,2768,,,,seasonal_naive
+Street Light Out Complaint,Street light,2025-09-01,2287,,,,seasonal_naive
+Street Light Out Complaint,Street light,2025-10-01,2849,,,,seasonal_naive
+Street Light Out Complaint,Street light,2025-11-01,2222,,,,seasonal_naive
+Street Light Out Complaint,Street light,2025-12-01,2217,,,,seasonal_naive
+Street Light Out Complaint,Street light,2026-01-01,2024,,,,seasonal_naive
+Street Light Out Complaint,Street light,2026-02-01,2348,,,,seasonal_naive
+Street Light Out Complaint,Street light,2026-03-01,3191,,,,seasonal_naive
+Street Light Out Complaint,Street light,2026-04-01,2386,,,,seasonal_naive
+Street Light Out Complaint,Street light,2026-05-01,2593,,,,seasonal_naive
+Street Light Out Complaint,Street light,2026-06-01,3930,,,,seasonal_naive
+Street Light Out Complaint,Street light,2026-07-01,2856,,,,seasonal_naive
+Street Light Out Complaint,Street light,2026-08-01,2411,,,,seasonal_naive
+Street Light Out Complaint,Street light,2026-09-01,2370,,,,seasonal_naive
+Street Light Out Complaint,Street light,2026-10-01,2405,,,,seasonal_naive
+Street Light Out Complaint,Street light,2026-11-01,2112,,,,seasonal_naive
+Street Light Out Complaint,Street light,2026-12-01,,1933,2217,2501,seasonal_naive
+Street Light Out Complaint,Street light,2027-01-01,,1765,2024,2283,seasonal_naive
+Street Light Out Complaint,Street light,2027-02-01,,2047,2348,2649,seasonal_naive
+Pothole in Street Complaint,Pothole,2024-12-01,917,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2025-01-01,2004,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2025-02-01,3129,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2025-03-01,4301,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2025-04-01,3324,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2025-05-01,2450,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2025-06-01,1889,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2025-07-01,1707,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2025-08-01,1505,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2025-09-01,1099,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2025-10-01,1004,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2025-11-01,928,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2025-12-01,1778,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2026-01-01,3670,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2026-02-01,3952,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2026-03-01,5070,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2026-04-01,5037,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2026-05-01,3129,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2026-06-01,2521,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2026-07-01,2179,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2026-08-01,2036,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2026-09-01,1790,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2026-10-01,1827,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2026-11-01,1340,,,,holt_winters_2021
+Pothole in Street Complaint,Pothole,2026-12-01,,1378,1773,2167,holt_winters_2021
+Pothole in Street Complaint,Pothole,2027-01-01,,2970,3821,4672,holt_winters_2021
+Pothole in Street Complaint,Pothole,2027-02-01,,3653,4699,5746,holt_winters_2021

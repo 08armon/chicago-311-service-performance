@@ -21,7 +21,7 @@ SKIP_TYPES = ("311 INFORMATION ONLY CALL", "Aircraft Noise Complaint")
 PAGE_SIZE = 50_000
 FIRST_MONTH = date(2019, 1, 1)   # the new system started Dec 18, 2018; start with the first full month
 OUT = Path("data/raw")
-TOKEN = os.environ.get("SOCRATA_APP_TOKEN")   # optional; a free app token raises your rate limit
+TOKEN = os.environ.get("SOCRATA_APP_TOKEN")   # optional; an app token raises the rate limit
 
 
 def next_month(d):

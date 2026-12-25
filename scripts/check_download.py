@@ -29,4 +29,4 @@ result = con.sql(f"""
 print(result.to_string(index=False))
 
 missing = result.loc[result["rows"] == 0, "sr_type"].tolist()
-print("All 12 types found." if not missing else f"NOT FOUND: {missing}")
+print(f"All {len(result)} types found." if not missing else f"NOT FOUND: {missing}")

@@ -1,0 +1,19 @@
+sr_type,short_label,model,mae,mape,chosen
+Graffiti Removal Request,Graffiti,seasonal_naive,811.5833,0.2094,False
+Graffiti Removal Request,Graffiti,holt_winters,763.2013,0.1991,False
+Graffiti Removal Request,Graffiti,holt_winters_2021,744.4219,0.1947,True
+Abandoned Vehicle Complaint,Abandoned vehicle,seasonal_naive,207.8333,0.0485,False
+Abandoned Vehicle Complaint,Abandoned vehicle,holt_winters,180.1582,0.0404,True
+Abandoned Vehicle Complaint,Abandoned vehicle,holt_winters_2021,181.252,0.0425,False
+Garbage Cart Maintenance,Garbage cart,seasonal_naive,287.0,0.0685,False
+Garbage Cart Maintenance,Garbage cart,holt_winters,267.975,0.0656,False
+Garbage Cart Maintenance,Garbage cart,holt_winters_2021,248.3602,0.0598,True
+Rodent Baiting/Rat Complaint,Rodents,seasonal_naive,347.9167,0.1153,True
+Rodent Baiting/Rat Complaint,Rodents,holt_winters,374.9162,0.1245,False
+Rodent Baiting/Rat Complaint,Rodents,holt_winters_2021,340.0847,0.1165,False
+Street Light Out Complaint,Street light,seasonal_naive,342.4167,0.128,True
+Street Light Out Complaint,Street light,holt_winters,486.8138,0.1763,False
+Street Light Out Complaint,Street light,holt_winters_2021,358.2785,0.1316,False
+Pothole in Street Complaint,Pothole,seasonal_naive,839.3333,0.3106,False
+Pothole in Street Complaint,Pothole,holt_winters,586.5292,0.2373,False
+Pothole in Street Complaint,Pothole,holt_winters_2021,547.2871,0.2227,True
